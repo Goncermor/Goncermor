@@ -1,4 +1,4 @@
-name: Language Stats
+name: Stats
 on:
   schedule:
     - cron: "0 0 * * *" # Runs once daily at midnight
@@ -13,13 +13,23 @@ jobs:
 
     steps:
       - uses: actions/checkout@v6
+
       - name: Generate top languages card
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: top-langs
-          options: username=${{ github.repository_owner }}&layout=donut&langs_count=6&theme_light=light_github&theme_dark=dark_github
+          options: username=${{ github.repository_owner }}&layout=donut&langs_count=10&theme_light=light_github&theme_dark=dark_github
           path: profile/top-langs.svg
           token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Generate stats card
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: stats
+          options: username=${{ github.repository_owner }}&show=reviews%2Cdiscussions_started%2Cdiscussions_answered%2Cprs_merged%2Cprs_merged_percentage%2Cprs_commented%2Cprs_reviewed%2Cissues_commented%2Ccontributions%2Call_time_contribs&show_icons=true&include_all_commits=true&theme=dark_github
+          path: profile/stats.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
       - name: Commit cards
         run: |
           git config user.name "Github Actions"
