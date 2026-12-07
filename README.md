@@ -26,6 +26,7 @@
 
 ## GitHub Stats
 
-![Stats](./profile/stats.svg)
-
-![Top Languages](./profile/top-langs.svg)
+<div style="display: flex; flex-direction: row;">
+  <img src="./profile/stats.svg" alt="GitHub Stats" />
+  <img src="./profile/top-langs.svg" alt="Top Languages" />
+</div>
