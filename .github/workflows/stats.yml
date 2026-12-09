@@ -6,7 +6,7 @@ on:
 
 jobs:
   build:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-slim
 
     permissions:
       contents: write
@@ -18,7 +18,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: top-langs
-          options: username=${{ github.repository_owner }}&layout=donut&langs_count=8&theme_light=light_github&theme_dark=dark_github
+          options: username=${{ github.repository_owner }}&layout=donut&langs_count=7&theme_light=light_github&theme_dark=dark_github
           path: profile/top-langs.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
