@@ -143,49 +143,49 @@
     <g class="stagger" style="animation-delay: 450ms">
       <circle cx="5" cy="6" r="5" fill="#555555" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        C 73.09%
+        C 80.28%
       </text>
     </g>
   </g><g transform="translate(0, 32)">
     <g class="stagger" style="animation-delay: 600ms">
-      <circle cx="5" cy="6" r="5" fill="#e34c26" />
+      <circle cx="5" cy="6" r="5" fill="#f34b7d" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        HTML 10.52%
+        C++ 8.09%
       </text>
     </g>
   </g><g transform="translate(0, 64)">
     <g class="stagger" style="animation-delay: 750ms">
-      <circle cx="5" cy="6" r="5" fill="#f34b7d" />
+      <circle cx="5" cy="6" r="5" fill="#3178c6" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        C++ 7.06%
+        TypeScript 4.92%
       </text>
     </g>
   </g><g transform="translate(0, 96)">
     <g class="stagger" style="animation-delay: 900ms">
-      <circle cx="5" cy="6" r="5" fill="#3178c6" />
+      <circle cx="5" cy="6" r="5" fill="#427819" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        TypeScript 4.29%
+        Makefile 2.46%
       </text>
     </g>
   </g><g transform="translate(0, 128)">
     <g class="stagger" style="animation-delay: 1050ms">
-      <circle cx="5" cy="6" r="5" fill="#427819" />
+      <circle cx="5" cy="6" r="5" fill="#f1e05a" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Makefile 2.07%
+        JavaScript 2.30%
       </text>
     </g>
   </g><g transform="translate(0, 160)">
     <g class="stagger" style="animation-delay: 1200ms">
-      <circle cx="5" cy="6" r="5" fill="#f1e05a" />
+      <circle cx="5" cy="6" r="5" fill="#663399" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        JavaScript 2.01%
+        CSS 1.10%
       </text>
     </g>
   </g><g transform="translate(0, 192)">
     <g class="stagger" style="animation-delay: 1350ms">
-      <circle cx="5" cy="6" r="5" fill="#663399" />
+      <circle cx="5" cy="6" r="5" fill="#4F5D95" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        CSS 0.96%
+        PHP 0.85%
       </text>
     </g>
   </g>
@@ -196,8 +196,8 @@
        <g class="stagger" style="animation-delay: 600ms">
         <path
           data-testid="lang-donut"
-          size="73.09"
-          d="M 60.40757060068731 123.4508557081083 A 56.66666666666667 56.66666666666667 0 1 0 116.66666666666667 60"
+          size="80.28"
+          d="M 63.08985718540238 98.21032366705215 A 56.66666666666667 56.66666666666667 0 1 0 116.66666666666667 60"
           stroke="#555555"
           fill="none"
           stroke-width="12">
@@ -207,9 +207,9 @@
        <g class="stagger" style="animation-delay: 700ms">
         <path
           data-testid="lang-donut"
-          size="10.52"
-          d="M 68.09181554694344 87.48456684832196 A 56.66666666666667 56.66666666666667 0 0 0 60.40757060068731 123.4508557081083"
-          stroke="#e34c26"
+          size="8.09"
+          d="M 78.84638420371594 74.46788296934035 A 56.66666666666667 56.66666666666667 0 0 0 63.08985718540238 98.21032366705215"
+          stroke="#f34b7d"
           fill="none"
           stroke-width="12">
         </path>
@@ -218,9 +218,9 @@
        <g class="stagger" style="animation-delay: 800ms">
         <path
           data-testid="lang-donut"
-          size="7.06"
-          d="M 85.31769820552915 69.46122961187693 A 56.66666666666667 56.66666666666667 0 0 0 68.09181554694344 87.48456684832196"
-          stroke="#f34b7d"
+          size="4.92"
+          d="M 93.47739421260252 64.96203675635503 A 56.66666666666667 56.66666666666667 0 0 0 78.84638420371594 74.46788296934035"
+          stroke="#3178c6"
           fill="none"
           stroke-width="12">
         </path>
@@ -229,9 +229,9 @@
        <g class="stagger" style="animation-delay: 900ms">
         <path
           data-testid="lang-donut"
-          size="4.29"
-          d="M 99.02031070759213 62.81764408986639 A 56.66666666666667 56.66666666666667 0 0 0 85.31769820552915 69.46122961187693"
-          stroke="#3178c6"
+          size="2.46"
+          d="M 101.71386050196223 62.0084129540581 A 56.66666666666667 56.66666666666667 0 0 0 93.47739421260252 64.96203675635503"
+          stroke="#427819"
           fill="none"
           stroke-width="12">
         </path>
@@ -240,9 +240,9 @@
        <g class="stagger" style="animation-delay: 1000ms">
         <path
           data-testid="lang-donut"
-          size="2.07"
-          d="M 106.15333315296854 60.983806381468824 A 56.66666666666667 56.66666666666667 0 0 0 99.02031070759213 62.81764408986639"
-          stroke="#427819"
+          size="2.3"
+          d="M 109.74110467007296 60.42479879101332 A 56.66666666666667 56.66666666666667 0 0 0 101.71386050196223 62.0084129540581"
+          stroke="#f1e05a"
           fill="none"
           stroke-width="12">
         </path>
@@ -251,9 +251,9 @@
        <g class="stagger" style="animation-delay: 1100ms">
         <path
           data-testid="lang-donut"
-          size="2.01"
-          d="M 113.25068615043658 60.10305479274327 A 56.66666666666667 56.66666666666667 0 0 0 106.15333315296854 60.983806381468824"
-          stroke="#f1e05a"
+          size="1.1"
+          d="M 113.64170424700356 60.08079640322779 A 56.66666666666667 56.66666666666667 0 0 0 109.74110467007296 60.42479879101332"
+          stroke="#663399"
           fill="none"
           stroke-width="12">
         </path>
@@ -262,9 +262,9 @@
        <g class="stagger" style="animation-delay: 1200ms">
         <path
           data-testid="lang-donut"
-          size="0.96"
-          d="M 116.66666666666671 60 A 56.66666666666667 56.66666666666667 0 0 0 113.25068615043658 60.10305479274327"
-          stroke="#663399"
+          size="0.85"
+          d="M 116.66666666666666 60 A 56.66666666666667 56.66666666666667 0 0 0 113.64170424700356 60.08079640322779"
+          stroke="#4F5D95"
           fill="none"
           stroke-width="12">
         </path>
