@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Gon&#231;alo Morais&#39; GitHub Stats, Rank: C+</title>
-        <desc id="descId">Total Stars Earned: 18, Total Commits  : 302, Total PRs: 7, Total PRs Merged: 6, Merged PRs Percentage: 85.71, Total Issues: 1, Contributed to (last year): 0, Contributed to (all time): 2</desc>
+        <desc id="descId">Total Stars Earned: 18, Total Commits  : 309, Total PRs: 7, Total PRs Merged: 6, Merged PRs Percentage: 85.71, Total Issues: 1, Contributed to (last year): 0, Contributed to (all time): 2</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 204.9357017442217;
+        stroke-dashoffset: 204.77124644483416;
       }
     }
   
@@ -184,7 +184,7 @@
         x="224.01"
         y="12.5"
         data-testid="commits"
-      >302</text>
+      >309</text>
     </g>
   </g><g transform="translate(0, 50)">
     <g class="stagger" style="animation-delay: 750ms" transform="translate(25, 0)">
