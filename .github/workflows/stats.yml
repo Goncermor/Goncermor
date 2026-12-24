@@ -20,7 +20,7 @@ jobs:
           card: top-langs
           options: username=${{ github.repository_owner }}&layout=donut&langs_count=7&theme_light=light_github&theme_dark=dark_github
           path: profile/top-langs.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
+          token: ${{ secrets.PAT }}
 
       - name: Generate stats card
         uses: stats-organization/github-readme-stats-action@v2
@@ -28,7 +28,7 @@ jobs:
           card: stats
           options: username=${{ github.repository_owner }}&show=stars%2Ccommits%2Cprs%2Cprs_merged%2Cprs_merged_percentage%2Cissues%2Ccontribs%2Call_time_contribs&show_icons=true&include_all_commits=true&theme=dark_github
           path: profile/stats.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
+          token: ${{ secrets.PAT }}
 
       - name: Commit cards
         run: |
