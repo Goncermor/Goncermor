@@ -26,10 +26,11 @@
 
 **Tools**
 
-![Tools](https://skillicons.dev/icons?i=vscode,visualstudio,rider)
+![Tools](https://skillicons.dev/icons?i=vscode,visualstudio,vim)
 
 ## GitHub Stats
 
-<div style="display: flex; flex-direction: row;">
+<div style="display: flex; flex-direction: row; gap: 8px;">
   <img src="./profile/stats.svg" alt="GitHub Stats" />
+  <img src="./profile/top-langs.svg" alt="Top Languages" />
 </div>
