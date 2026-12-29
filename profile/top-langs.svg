@@ -143,49 +143,49 @@
     <g class="stagger" style="animation-delay: 450ms">
       <circle cx="5" cy="6" r="5" fill="#7355dd" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        C# 45.75%
+        C# 44.82%
       </text>
     </g>
   </g><g transform="translate(0, 32)">
     <g class="stagger" style="animation-delay: 600ms">
       <circle cx="5" cy="6" r="5" fill="#555555" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        C 37.46%
+        C 38.72%
       </text>
     </g>
   </g><g transform="translate(0, 64)">
     <g class="stagger" style="animation-delay: 750ms">
       <circle cx="5" cy="6" r="5" fill="#e34c26" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        HTML 10.54%
+        HTML 10.33%
       </text>
     </g>
   </g><g transform="translate(0, 96)">
     <g class="stagger" style="animation-delay: 900ms">
       <circle cx="5" cy="6" r="5" fill="#f34b7d" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        C++ 2.14%
+        C++ 2.10%
       </text>
     </g>
   </g><g transform="translate(0, 128)">
     <g class="stagger" style="animation-delay: 1050ms">
       <circle cx="5" cy="6" r="5" fill="#4F5D95" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        PHP 2.08%
+        PHP 2.03%
       </text>
     </g>
   </g><g transform="translate(0, 160)">
     <g class="stagger" style="animation-delay: 1200ms">
       <circle cx="5" cy="6" r="5" fill="#427819" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Makefile 1.12%
+        Makefile 1.11%
       </text>
     </g>
   </g><g transform="translate(0, 192)">
     <g class="stagger" style="animation-delay: 1350ms">
       <circle cx="5" cy="6" r="5" fill="#858585" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        NSIS 0.91%
+        NSIS 0.89%
       </text>
     </g>
   </g>
@@ -196,8 +196,8 @@
        <g class="stagger" style="animation-delay: 600ms">
         <path
           data-testid="lang-donut"
-          size="45.75"
-          d="M 131.61947283137113 171.32492037927523 A 56.66666666666667 56.66666666666667 0 0 0 116.66666666666667 60"
+          size="44.82"
+          d="M 134.7860145466854 170.35838244772523 A 56.66666666666667 56.66666666666667 0 0 0 116.66666666666667 60"
           stroke="#7355dd"
           fill="none"
           stroke-width="12">
@@ -207,8 +207,8 @@
        <g class="stagger" style="animation-delay: 700ms">
         <path
           data-testid="lang-donut"
-          size="37.46"
-          d="M 67.37380705181715 88.71447351296494 A 56.66666666666667 56.66666666666667 0 0 0 131.61947283137113 171.32492037927523"
+          size="38.72"
+          d="M 67.96393620769899 87.69849176812923 A 56.66666666666667 56.66666666666667 0 0 0 134.7860145466854 170.35838244772523"
           stroke="#555555"
           fill="none"
           stroke-width="12">
@@ -218,8 +218,8 @@
        <g class="stagger" style="animation-delay: 800ms">
         <path
           data-testid="lang-donut"
-          size="10.54"
-          d="M 94.98127216597831 64.31349315769373 A 56.66666666666667 56.66666666666667 0 0 0 67.37380705181715 88.71447351296494"
+          size="10.33"
+          d="M 95.37661844737278 64.15147878800387 A 56.66666666666667 56.66666666666667 0 0 0 67.96393620769899 87.69849176812923"
           stroke="#e34c26"
           fill="none"
           stroke-width="12">
@@ -229,8 +229,8 @@
        <g class="stagger" style="animation-delay: 900ms">
         <path
           data-testid="lang-donut"
-          size="2.14"
-          d="M 102.19523191589852 61.87899754883166 A 56.66666666666667 56.66666666666667 0 0 0 94.98127216597831 64.31349315769373"
+          size="2.1"
+          d="M 102.47080643690994 61.80694862648419 A 56.66666666666667 56.66666666666667 0 0 0 95.37661844737278 64.15147878800387"
           stroke="#f34b7d"
           fill="none"
           stroke-width="12">
@@ -240,8 +240,8 @@
        <g class="stagger" style="animation-delay: 1000ms">
         <path
           data-testid="lang-donut"
-          size="2.08"
-          d="M 109.45849088932162 60.460320823212236 A 56.66666666666667 56.66666666666667 0 0 0 102.19523191589852 61.87899754883166"
+          size="2.03"
+          d="M 109.56445009802279 60.44683359217959 A 56.66666666666667 56.66666666666667 0 0 0 102.47080643690994 61.80694862648419"
           stroke="#4F5D95"
           fill="none"
           stroke-width="12">
@@ -251,8 +251,8 @@
        <g class="stagger" style="animation-delay: 1100ms">
         <path
           data-testid="lang-donut"
-          size="1.12"
-          d="M 113.42840254283014 60.092602321108245 A 56.66666666666667 56.66666666666667 0 0 0 109.45849088932162 60.460320823212236"
+          size="1.11"
+          d="M 113.49949814692238 60.0885776685514 A 56.66666666666667 56.66666666666667 0 0 0 109.56445009802279 60.44683359217959"
           stroke="#427819"
           fill="none"
           stroke-width="12">
@@ -262,8 +262,8 @@
        <g class="stagger" style="animation-delay: 1200ms">
         <path
           data-testid="lang-donut"
-          size="0.91"
-          d="M 116.66666666666671 60 A 56.66666666666667 56.66666666666667 0 0 0 113.42840254283014 60.092602321108245"
+          size="0.89"
+          d="M 116.66666666666666 60 A 56.66666666666667 56.66666666666667 0 0 0 113.49949814692238 60.0885776685514"
           stroke="#858585"
           fill="none"
           stroke-width="12">
