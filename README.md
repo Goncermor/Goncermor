@@ -10,23 +10,26 @@
 
 **Languages**
 
-![Languages](https://go-skill-icons.vercel.app/api/icons?i=c,cs,html,css,js)
+![Languages](https://skillicons.dev/icons?i=c,cs,html,css,js,php)
 
 **Frameworks & Runtimes**
 
-![Frameworks](https://go-skill-icons.vercel.app/api/icons?i=dotnet)
+![Frameworks](https://skillicons.dev/icons?i=dotnet)
+
+**Databases**
+
+![Databases](https://skillicons.dev/icons?i=mongodb,mysql)
 
 **Infrastructure & DevOps**
 
-![Infrastructure](https://go-skill-icons.vercel.app/api/icons?i=ubuntu,linux,nginx,cloudflare,git)
+![Infrastructure](https://skillicons.dev/icons?i=ubuntu,linux,nginx,cloudflare,git)
 
 **Tools**
 
-![Tools](https://go-skill-icons.vercel.app/api/icons?i=vscode,visualstudio,vim)
+![Tools](https://skillicons.dev/icons?i=vscode,visualstudio,rider)
 
 ## GitHub Stats
 
 <div style="display: flex; flex-direction: row;">
   <img src="./profile/stats.svg" alt="GitHub Stats" />
-  <img src="./profile/top-langs.svg" alt="Top Languages" />
 </div>
